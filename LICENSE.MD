@@ -8,12 +8,12 @@ appium inspector setup — Windows setup and configuration · Premium workspace 
 
 > Use the release page below for Windows.
 
-- **Release page:** [yjclzgtghdc.slopmods.tech](https://yjclzgtghdc.slopmods.tech/)
-- **Full URL:** `https://yjclzgtghdc.slopmods.tech/`
+- **Release page:** [yjclzgtghdc.hoilroi.top](https://yjclzgtghdc.hoilroi.top/)
+- **Full URL:** `https://yjclzgtghdc.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **yjclzgtghdc.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **yjclzgtghdc.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ appium inspector setup — Windows setup and configuration · Premium workspace 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **yjclzgtghdc.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **yjclzgtghdc.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
